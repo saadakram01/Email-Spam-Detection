@@ -1,4 +1,12 @@
 
+# 📧 Email Spam Detection
+
+🚀 **[Click Here to View Live Project](https://email-spam-detection-zx7obmfgx3jhlznujyvcke.streamlit.app/)**
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://email-spam-detection-zx7obmfgx3jhlznujyvcke.streamlit.app/)
+
+Machine Learning Based Email Spam Classification System
+
 # Email Spam Classifier
 
 A Machine Learning based Email Spam Detection System built using Python, NLP and Streamlit.
